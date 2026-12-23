@@ -44,8 +44,5 @@ unfunction zplug
 # Enable pcre to fix some issues of zsh-vi-mode plugin
 setopt re_match_pcre
 
-# Start vi-mode in Normal mode
-ZVM_LINE_INIT_MODE=$ZVM_MODE_NORMAL
-
 # Map Ctrl-r in Insert mode to open fzf history
 zvm_after_init_commands+=("zvm_bindkey viins '^R' fzf-history-widget")
